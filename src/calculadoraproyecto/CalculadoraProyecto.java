@@ -14,12 +14,13 @@ public class CalculadoraProyecto {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        CalculadoraEjemplo calc = new CalculadoraEjemplo(10, 5);
+        CalculadoraEjemplo calc = new CalculadoraEjemplo(30, 8);
 
         System.out.println("Suma: " + calc.suma(10, 5));
         System.out.println("Resta: " + calc.resta(10, 5));
         System.out.println("Multiplicacion: " + calc.multiplicacion(10, 5));
         System.out.println("Division: " + calc.division(10, 5));
+        System.out.println("Fin de las operaciones");
     }
     
 }
